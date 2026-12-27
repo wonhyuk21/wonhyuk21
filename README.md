@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=43554e&height=200&text=WonhyukJeong&fontSize=90&fontColor=c1eb6b" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=43554e&height=200&text=WonHyukJeong&fontSize=90&fontColor=c1eb6b" width="100%"/>
 
 <br><br>
 
@@ -21,6 +21,7 @@
 <img src="https://img.shields.io/badge/Oracle-DC3450?style=flat-square"/>&nbsp;
 <img src="https://img.shields.io/badge/CesiumJS-35354B?style=flat-square&logo=cesium&logoColor=white"/>&nbsp;
 <img src="https://img.shields.io/badge/GeoServer-00576B?style=flat-square"/>&nbsp;
-<img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>&nbsp;
+<img src="https://img.shields.io/badge/aws-333664?style=flat-square"/>
 
 </div>
